@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Base URL - uses Vite proxy in development
-const API_URL = '/api';
+const API_URL = 'https://campusmart-backend-2rxv.onrender.com/api';
 
 // Create axios instance
 const api = axios.create({
